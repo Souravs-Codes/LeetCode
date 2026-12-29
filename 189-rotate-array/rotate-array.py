@@ -1,12 +1,5 @@
 class Solution(object):
-    def reverseList(self,nums,left,right):
-        while (left<right):
-            nums[left],nums[right]=nums[right],nums[left]
-            left +=1
-            right -=1
     def rotate(self, nums, k):
-        n=len(nums)
+        n= len(nums)
         k=k%n
-        self.reverseList(nums,n-k,n-1)
-        self.reverseList(nums,0,n-k-1)
-        self.reverseList(nums,0,n-1)
+        nums[:]=nums[n-k:]+nums[0:n-k]
