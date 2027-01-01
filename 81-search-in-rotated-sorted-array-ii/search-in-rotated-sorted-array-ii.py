@@ -16,7 +16,9 @@ class Solution(object):
                     high = mid -1
                 else:
                     low = mid+1
-            else:
+            elif nums[mid]==nums[high]:
                 high -=1
+            elif nums[low]==nums[mid]:
+                low +=1
         return False
                 
